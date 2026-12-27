@@ -1,0 +1,1 @@
+import{t as e}from"./browser-CykP61IV.js";e();
